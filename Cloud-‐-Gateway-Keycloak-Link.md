@@ -12,17 +12,18 @@ Create Client scope to pass the serialNumber user attribute
 ![afbeelding](https://github.com/user-attachments/assets/beab8b88-9720-496e-9c7a-c095b4eba961)
 
 Choose 'Configure a new mapper'
-	1. Name: "serialNumberMapper"
-	2. User Attribute: "serialNumber"
-	3. Token Claim Name: "serialNumber"
+* Name: "serialNumberMapper"
+* User Attribute: "serialNumber"
+* Token Claim Name: "serialNumber"
+
 ![afbeelding](https://github.com/user-attachments/assets/b4368359-6209-4ba7-b817-52c0826964f6)
 
 Create Client for a gateway:
-1. Step 1: Client ID: "gateway-XYZ"
-2. Step 2: Enable "Client Authentication"
-3 Step 3: Enable "standard flow"  ?????????
-3. Step 3: Add Valid redirect URI: https://hostname/*
-4. Add client scope "serialNumberScope" as default
+* Step 1: Client ID: "gateway-XYZ"
+* Step 2: Enable "Client Authentication"
+* Step 3: Enable "standard flow"  ?????????
+* Step 4: Add Valid redirect URI: https://hostname/*
+* Add client scope "serialNumberScope" as default
 
 
 Create Identity provider:
