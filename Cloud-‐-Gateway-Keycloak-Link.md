@@ -28,10 +28,10 @@ Create Client for a gateway:
 
 Create Identity provider:
 
-Select Keycloak-oidc
-Discovery endpoint, fill in the correct realm in the url instead of 'REALMNAME': https://hostname/auth/realms/REALMNAME/.well-known/openid-configuration
-    Client ID: "gateway-XYZ", credentials found on the cloud instance gateway client
-Save it and edit
-    Enable "Verify essential claim"
-    Essential claim: "serialNumber"
-    Essential claim value: The serial number of this gateway instance
+* Select Keycloak-oidc
+* Discovery endpoint, fill in the correct realm in the url instead of 'REALMNAME': https://hostname/auth/realms/REALMNAME/.well-known/openid-configuration
+* Client ID: "gateway-XYZ", credentials found on the cloud instance gateway client
+* Save it and edit
+* Enable "Verify essential claim"
+* Essential claim: "serialNumber"
+* Essential claim value: The serial number of this gateway instance
