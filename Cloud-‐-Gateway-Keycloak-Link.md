@@ -17,10 +17,18 @@ Choose 'Configure a new mapper'
 	3. Token Claim Name: "serialNumber"
 ![afbeelding](https://github.com/user-attachments/assets/b4368359-6209-4ba7-b817-52c0826964f6)
 
+Create Client for a gateway:
+1. Step 1: Client ID: "gateway-XYZ"
+2. Step 2: Enable "Client Authentication"
+3 Step 3: Enable "standard flow"  ?????????
+3. Step 3: Add Valid redirect URI: https://hostname/*
+4. Add client scope "serialNumberScope" as default
+
+
 Create Identity provider:
 
-    Select Keycloak-oidc
-    Discovery endpoint, fill in the correct realm in the url instead of 'REALMNAME': https://hostname/auth/realms/REALMNAME/.well-known/openid-configuration
+Select Keycloak-oidc
+Discovery endpoint, fill in the correct realm in the url instead of 'REALMNAME': https://hostname/auth/realms/REALMNAME/.well-known/openid-configuration
     Client ID: "gateway-XYZ", credentials found on the cloud instance gateway client
 Save it and edit
     Enable "Verify essential claim"
