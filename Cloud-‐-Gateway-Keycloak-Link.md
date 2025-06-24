@@ -1,5 +1,6 @@
 Some notes on achieving this manually:
-## On the cloud:
+# Manual setup (not necessary for vdl-es deployment)
+On the cloud:
 
 Create Client scope to pass the serialNumber user attribute
 1. Create Client Scope with name "serialNumberScope"
@@ -39,8 +40,8 @@ Create Identity provider:
 
 
 
-## Edditing mapper
-# Mapper Customization
+# Auto Setup (VDL Custom Project)
+## Mapper Customization
 The configuration for which roles in the cloud IDP result in which roles in the gateway, are configured in:
 Identity Providers --> [keycloak-oidc] --> Mappers
 
