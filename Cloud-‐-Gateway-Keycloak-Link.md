@@ -23,7 +23,7 @@ Create Client for a gateway:
 * Step 2: Enable "Client Authentication"
 * Step 3: Enable "standard flow"  ?????????
 * Step 4: Add Valid redirect URI: https://hostname/*
-* Add client scope "serialNumberScope" as default
+* Add client scope "serialNumberScope" and "cloudRoleScope" as default
 
 
 Create Identity provider:
