@@ -64,3 +64,5 @@ Intitially, a 1 on 1 mapping was setup:
 
             keycloakProvider.createUpdateIdentityProviderMapper(IDP_REALM, IDP_ALIAS, mapperName, "oidc-role-idp-mapper", mapperConfig);
         });
+
+This can be changed into a more custom setup, such as one role in the cloud resulting in multiple roles in the gateway.
