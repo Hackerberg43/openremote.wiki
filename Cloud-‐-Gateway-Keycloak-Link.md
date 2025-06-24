@@ -1,4 +1,3 @@
-Some notes on achieving this manually:
 # Manual setup (not necessary for vdl-es deployment)
 On the cloud:
 
