@@ -9,7 +9,7 @@
 7. In the relevant realm, go to clients and find the client with "clientId"
     * Enable "Client Authentication" and "Standard Flow"
     * Add Valid redirect URI: https://10.4.0.41/*
-    * Add client scope "serialNumberScope" as default
+    * Add client scope "serialNumberScope" and "cloudRolesScope" as default
 
 
 ### Balenacloud
